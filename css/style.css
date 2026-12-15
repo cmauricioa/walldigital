@@ -6029,3 +6029,24 @@ and (orientation: landscape) {
         background-position: center center !important;
     }
 }
+
+/* Reactivar partículas en smartphones */
+@media screen and (max-width: 767px) {
+
+    #particles-js {
+        height: 300px !important;
+        position: relative;
+        overflow: hidden;
+    }
+
+    #particles-js canvas {
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+        pointer-events: none;
+    }
+
+    #particles-js .center-col {
+        z-index: 2;
+    }
+}
